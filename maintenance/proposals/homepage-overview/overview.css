@@ -1,0 +1,34 @@
+/* Homepage overview strip (proposal, not published). Sits between .hero and .ecosystem. */
+.tcc-overview{max-width:1232px;margin:28px auto 32px;padding:0 24px;box-sizing:content-box;font-family:CreatecoShell,Arial,sans-serif}
+.tcc-overview__head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0 4px 14px}
+.tcc-overview__head h2{margin:0;font-size:22px;line-height:1.2;letter-spacing:-.01em;color:#17142b}
+.tcc-overview__head a{font-size:15px;font-weight:600;color:#3b2bd6;text-decoration:none;white-space:nowrap}
+.tcc-overview__head a:hover{text-decoration:underline}
+.tcc-overview__grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tcc-tile{position:relative;display:flex;flex-direction:column;gap:6px;min-height:132px;padding:18px 18px 16px;border-radius:20px;background:#fff;border:1px solid #e3ddf7;color:#17142b;transition:transform .15s ease,box-shadow .15s ease}
+.tcc-tile:hover,.tcc-tile:focus-within{transform:translateY(-2px);box-shadow:0 10px 24px rgba(40,24,120,.14)}
+.tcc-tile__kind{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5b4fa8}
+.tcc-tile__name{margin:0;font-size:20px;font-weight:700;line-height:1.15}
+.tcc-tile__line{margin:0;font-size:15px;line-height:1.4;color:#3a3657;flex:1}
+.tcc-tile__icons{position:absolute;top:16px;right:16px;display:flex;gap:4px}
+.tcc-tile__icons img{width:26px;height:26px;border-radius:7px}
+.tcc-tile a{font-size:15px;font-weight:650;color:#3b2bd6;text-decoration:none;margin-top:4px}
+.tcc-tile a::after{content:"";position:absolute;inset:0;border-radius:20px}
+.tcc-tile a:focus-visible{outline:none}
+.tcc-tile:focus-within{outline:3px solid #3b2bd6;outline-offset:2px}
+@media (max-width:900px){.tcc-overview__grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){
+  .tcc-overview{margin:20px auto 24px;padding:0 16px}
+  .tcc-overview__head{margin:0 2px 10px}.tcc-overview__head h2{font-size:19px}
+  .tcc-overview__grid{grid-template-columns:1fr;gap:8px}
+  .tcc-tile{min-height:0;padding:12px 40px 12px 14px;gap:2px;border-radius:16px}
+  .tcc-tile__kind,.tcc-tile__icons{display:none}
+  .tcc-tile__name{font-size:17px}.tcc-tile__line{font-size:14px;line-height:1.35}
+  /* link text stays for screen readers; the link covers the whole tile and a chevron replaces the text */
+  .tcc-tile a{position:absolute;inset:0;margin:0;font-size:0;color:transparent;border-radius:16px}
+  .tcc-tile::before{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:24px;color:#3b2bd6}
+}
+@media (prefers-reduced-motion:reduce){.tcc-tile{transition:none}.tcc-tile:hover{transform:none}}
+
+/* Plain label under each poetic section eyebrow */
+.tcc-plain{display:block;margin-top:8px;font-size:16px;font-weight:500;letter-spacing:0;text-transform:none;color:inherit;opacity:.8}
