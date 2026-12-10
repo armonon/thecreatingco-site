@@ -34,3 +34,10 @@ Copy, issue number and page numbers are placeholders.
 - `radio` (O, Radio tuner): a retro radio. Turn the dial (drag, scroll, arrow keys) or press a preset to tune into each product, with static between stations.
 - `select` (P, Game select): "Choose your path" select screen with a big preview, playful stat bars and a blinking Press Start.
 - `receipt` (Q, Receipt): the homepage prints out as a receipt; every product is a line item marked FREE, total $0.00 to start.
+
+## Round 4 (R–U, experimental): `concepts4.js`, run `tccConcept4(name)`
+
+- `vending` (R, Vending machine): every product sits in a slot with a code (A1–C2). Tap a slot or punch its code on the keypad and it drops into the tray with an Open link. "Free, no coins needed."
+- `transit` (S, Transit map): a network map with three lines (Make, Connect, Explore) meeting at a thecreatingco hub. Tap a stop to see where it goes.
+- `records` (T, Record shelf): each product is an album on a shelf. Pick one and the vinyl slides out of the sleeve, with the product's features as a tracklist.
+- `cards` (U, Holo trading cards): "Collect the whole set." Six holographic cards that tilt and shimmer with the pointer.
