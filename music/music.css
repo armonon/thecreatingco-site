@@ -22,7 +22,7 @@
 .mu-tools a:hover{outline:2px solid var(--accent,#ffcf8a)}
 .mu-foot{max-width:1180px;margin:0 auto;padding:24px;border-top:1px solid rgba(127,127,127,.2);opacity:.75;font-size:.9rem}
 .mu-foot a{color:inherit}
-@media (max-width:600px){.music-page{padding:16px 16px 56px}
+@media (max-width:600px){.music-page{padding:16px 16px 56px}.mu-section{padding-top:40px}}
 .mu-install h2{margin:0 0 10px;font-size:1.15rem}
 .mu-install-wrap{padding-top:28px}
 /* Vending machine */
