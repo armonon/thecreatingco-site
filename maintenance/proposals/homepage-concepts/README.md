@@ -27,3 +27,10 @@ Copy, issue number and page numbers are placeholders.
 - `split` (L, Split screen): bold colour fields by purpose: Create | Connect on top, Discover below.
 - `search` (M, Search-first): one big box asking "What do you want to do?" with suggestions
   that narrow as you type, plus quick-pick chips.
+
+## Round 3 (N–Q, experimental): `concepts3.js`, run `tccConcept3(name)`
+
+- `board` (N, Moodboard): a cork pinboard of polaroid screenshots, tape, sticky notes and red string. Polaroids can be dragged.
+- `radio` (O, Radio tuner): a retro radio. Turn the dial (drag, scroll, arrow keys) or press a preset to tune into each product, with static between stations.
+- `select` (P, Game select): "Choose your path" select screen with a big preview, playful stat bars and a blinking Press Start.
+- `receipt` (Q, Receipt): the homepage prints out as a receipt; every product is a line item marked FREE, total $0.00 to start.
