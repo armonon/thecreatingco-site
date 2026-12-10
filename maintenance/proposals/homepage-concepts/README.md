@@ -17,3 +17,13 @@ console, then run `tccConcept('paths')` (or `map`, `desktop`, `magazine`). Reloa
 Images load from the live site; nothing in the deployable tree changes.
 
 Copy, issue number and page numbers are placeholders.
+
+## Round 2 (J–M): `concepts2.js`, run `tccConcept2(name)`
+
+- `type` (J, Giant type): six huge verbs (MAKE, TOOLS, SHARE, TALK, WANDER, SHOP) fill the page;
+  hovering one floats that product's screenshot next to the cursor.
+- `chat` (K, Chat): the homepage is a friendly conversation. Tap a reply ("I want to make
+  something") and it answers with the matching places.
+- `split` (L, Split screen): bold colour fields by purpose: Create | Connect on top, Discover below.
+- `search` (M, Search-first): one big box asking "What do you want to do?" with suggestions
+  that narrow as you type, plus quick-pick chips.
