@@ -22,3 +22,15 @@ screenshots in `screenshots/`.
 To ship it: reconcile the live homepage source first (see README.md, the
 `audit-live-source.py` step), then move the tile markup into the homepage HTML
 and the CSS into a stylesheet. Copy for each tile and label is a first draft.
+
+## More style directions (Dec 10)
+
+`variants.js` adds `window.tccOverview(name)` with four more looks for the same
+six offerings. Run it on the live homepage in a browser, then call one of:
+
+- `bento`: big Momentium Suite tile with a screenshot, colour-coded tiles for the rest
+- `index`: editorial numbered list ("Make, connect and discover in one place")
+- `rail`: dark band of screenshot cards you swipe through, with Create / Connect / Discover / Shop filter chips
+- `navbar`: lightest option, one "Jump to" row of coloured pills
+
+Screenshots: `screenshots/0-all-styles-desktop.jpg` (side by side) and 6–9 / 6b–9b (desktop / phone).
