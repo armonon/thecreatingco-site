@@ -1,0 +1,55 @@
+.music-page{max-width:1180px;margin:0 auto;padding:24px 24px 80px;color:inherit}
+.mu-crumb{margin-bottom:28px}
+.mu-hero{padding:48px 0 40px;border-bottom:1px solid rgba(127,127,127,.2)}
+.mu-eyebrow{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#777;margin:0 0 14px}
+.mu-hero h1{font-size:clamp(2.2rem,5.5vw,4.2rem);line-height:1.02;letter-spacing:-.03em;max-width:15ch;margin:0 0 18px}
+.mu-lede{font-size:1.15rem;line-height:1.55;max-width:56ch;color:#4a4a4a;margin:0 0 28px}
+.mu-jump{display:flex;flex-wrap:wrap;gap:10px}
+.mu-jump a{padding:10px 16px;border-radius:999px;border:1px solid rgba(127,127,127,.35);text-decoration:none;color:inherit;font-weight:600;font-size:.95rem}
+.mu-jump a:first-child{background:var(--accent,#ffcf8a);border-color:transparent;color:#111}
+.mu-section{padding:56px 0 8px;scroll-margin-top:80px}
+.mu-section-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-bottom:24px}
+.mu-section-head h2{font-size:clamp(1.6rem,3vw,2.2rem);letter-spacing:-.02em;margin:0}
+.mu-section-head p{margin:0;color:#5a5a5a;max-width:52ch}
+.mu-kind{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:#777;margin:0 0 6px}
+.mu-plugin-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.mu-plugin{display:flex;flex-direction:column;border-radius:20px;overflow:hidden;border:1px solid rgba(127,127,127,.22);background:rgba(127,127,127,.06)}
+.mu-plugin-face{height:120px;display:flex;align-items:center;justify-content:center;gap:22px;background:linear-gradient(135deg,#1b1b1f,#2a2630);position:relative}
+.mu-plugin:nth-child(6n+1) .mu-plugin-face{background:linear-gradient(135deg,#1d2a2a,#25403a)}
+.mu-plugin:nth-child(6n+2) .mu-plugin-face{background:linear-gradient(135deg,#2a1f1d,#4a2d22)}
+.mu-plugin:nth-child(6n+3) .mu-plugin-face{background:linear-gradient(135deg,#1d2030,#2b3352)}
+.mu-plugin:nth-child(6n+4) .mu-plugin-face{background:linear-gradient(135deg,#241d2e,#3e2c52)}
+.mu-plugin:nth-child(6n+5) .mu-plugin-face{background:linear-gradient(135deg,#2e1d1d,#5a2626)}
+.mu-plugin:nth-child(6n+6) .mu-plugin-face{background:linear-gradient(135deg,#1d2a30,#21485a)}
+.mu-knob{width:58px;height:58px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#5a5a62,#1a1a1e 70%);box-shadow:0 6px 14px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.15);position:relative}
+.mu-knob::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:16px;margin-left:-1.5px;border-radius:2px;background:var(--accent,#ffcf8a);transform-origin:50% 22px;transform:rotate(-35deg)}
+.mu-knob-sm{width:40px;height:40px}.mu-knob-sm::after{top:5px;height:11px;transform-origin:50% 15px;transform:rotate(50deg)}
+.mu-meter{display:flex;flex-direction:column-reverse;gap:3px}
+.mu-meter i{display:block;width:10px;height:7px;border-radius:2px;background:#59d38c}
+.mu-meter i:nth-child(4){background:#e9c655}.mu-meter i:nth-child(5){background:rgba(255,255,255,.15)}
+.mu-plugin-body{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+.mu-plugin-body h3,.mu-app h3{font-size:1.3rem;margin:0 0 8px;letter-spacing:-.01em}
+.mu-plugin-body>p:not(.mu-kind),.mu-app p:not(.mu-kind){margin:0 0 14px;line-height:1.5;color:#4f4f4f}
+.mu-formats{list-style:none;padding:0;margin:0 0 18px;display:flex;flex-wrap:wrap;gap:6px}
+.mu-formats li{font-size:.75rem;font-weight:600;padding:4px 9px;border-radius:6px;border:1px dashed rgba(127,127,127,.45);opacity:.55}
+.mu-formats li.mu-on{border-style:solid;opacity:1}
+.mu-plugin-actions{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.mu-plugin-actions a,.mu-app-actions a{font-weight:600;color:inherit}
+.mu-status{font-size:.8rem;font-weight:600;padding:5px 10px;border-radius:999px}
+.mu-soon{background:rgba(233,198,85,.18)}
+.mu-download{display:inline-flex;padding:10px 16px;border-radius:12px;background:var(--accent,#ffcf8a);color:#111!important;text-decoration:none}
+.mu-install{margin-top:22px;padding:22px 24px;border-radius:18px;border:1px solid rgba(127,127,127,.22)}
+.mu-install h3{margin:0 0 10px;font-size:1.05rem}
+.mu-install ol{margin:0 0 10px;padding-left:1.2em;line-height:1.7;opacity:.85}
+.mu-install code{font-size:.85em;padding:1px 6px;border-radius:5px;background:rgba(127,127,127,.15)}
+.mu-note{margin:0;color:#555}
+.mu-app-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.mu-app{display:flex;flex-direction:column;justify-content:space-between;padding:20px;border-radius:18px;border:1px solid rgba(127,127,127,.22)}
+.mu-app-actions{display:flex;gap:16px}
+.mu-app-actions .mu-sub{opacity:.65;font-weight:500}
+.mu-tools{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.mu-tools a{display:inline-block;padding:9px 14px;border-radius:10px;background:rgba(127,127,127,.1);text-decoration:none;color:inherit;font-weight:500}
+.mu-tools a:hover,.mu-jump a:hover{outline:2px solid var(--accent,#ffcf8a)}
+.mu-foot{max-width:1180px;margin:0 auto;padding:24px;border-top:1px solid rgba(127,127,127,.2);opacity:.75;font-size:.9rem}
+.mu-foot a{color:inherit}
+@media (max-width:600px){.music-page{padding:16px 16px 56px}.mu-hero{padding:24px 0 28px}.mu-plugin-grid{grid-template-columns:1fr}.mu-section{padding-top:40px}}
