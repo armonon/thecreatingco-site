@@ -80,4 +80,4 @@
 @media (max-width:860px){.vm-band{margin:0 -16px;padding:24px 12px 28px;border-radius:20px}.vm{grid-template-columns:1fr;padding:14px;border-radius:22px}.vm-top b{font-size:22px}.vm-badge{display:none}
 .vm-glass{gap:30px 10px;padding:10px 10px 32px}.slot{grid-template-columns:1fr;gap:8px;padding:8px}.slot b{font-size:15px}.slot small{font-size:12.5px}
 .vm-panel{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}.vm-screen{min-height:0;font-size:13px}.vm-screen b{font-size:20px}.vm-keys button{padding:9px 0;font-size:16px}.vm-coin{grid-column:1/-1}
-.vm-card{grid-template-columns:84px 1fr;gap:12px;padding:12px}.vm-card .acts{grid-column:1/-1;flex-direction:row}.vm-card .acts>*{flex:1}.vm-card h3{font-size:17px}}
+.vm-card{grid-template-columns:84px 1fr;gap:12px;padding:12px}.vm-card .acts{grid-column:1/-1;flex-direction:row;align-items:center}.vm-card .acts>*{flex:1;white-space:nowrap}.vm-card h3{font-size:17px}}
