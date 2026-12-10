@@ -41,3 +41,10 @@ Copy, issue number and page numbers are placeholders.
 - `transit` (S, Transit map): a network map with three lines (Make, Connect, Explore) meeting at a thecreatingco hub. Tap a stop to see where it goes.
 - `records` (T, Record shelf): each product is an album on a shelf. Pick one and the vinyl slides out of the sleeve, with the product's features as a tracklist.
 - `cards` (U, Holo trading cards): "Collect the whole set." Six holographic cards that tilt and shimmer with the pointer.
+
+## Round 5 (V–Y, experimental): `concepts5.js`, run `tccConcept5(name)`
+
+- `departures` (V, Departures board): an airport split-flap board where each product is a destination with a gate and a status (Boarding, On time, Now open). Picking a row prints a free boarding pass with a Board now link.
+- `orbit` (W, Solar system): products orbit a "what you make" sun on three rings (Make, Connect, Explore). Hover pauses the orbit; tap a planet to land.
+- `building` (X, Building + elevator): a cross-section of a six-floor building, one product per floor. Press a floor button and the lift travels there and lights up the floor.
+- `stamps` (Y, Postage stamps): a perforated sheet of stamps, all FREE. Tap one and it sticks to the envelope, which shows where it delivers you.
