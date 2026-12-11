@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vocal Engine by Prem: free Mac vocal plugin | thecreatingco</title>
-<meta name="description" content="A free vocal chain in one plugin for Mac: pitch Lock with MIDI control, tone, space, layers and a Scope that shows your pitch. Audio Unit, VST3 and standalone. Public test build.">
+<meta name="description" content="A free vocal effects chain in one plugin for Mac: compression, tone, saturation, modulation, layers and space, on a live oscilloscope screen. No auto-tune. Audio Unit, VST3 and standalone. Public test build.">
 <link rel="canonical" href="https://thecreatingco.com/vocal-engine/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e1422'/%3E%3Cpath d='M5 18h4l3-8 4 14 3-10 2 4h6' fill='none' stroke='%2378b8ff' stroke-width='2.6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
-<meta property="og:title" content="Vocal Engine by Prem for Mac"><meta property="og:description" content="A vocal chain in one plugin, with pitch Lock and a live pitch Scope. Free public test build."><meta property="og:type" content="website"><meta property="og:url" content="https://thecreatingco.com/vocal-engine/"><meta property="og:image" content="https://thecreatingco.com/assets/vocal-engine/editor.jpg">
+<meta property="og:title" content="Vocal Engine by Prem for Mac"><meta property="og:description" content="A vocal effects chain in one plugin, on a live oscilloscope screen. Free public test build."><meta property="og:type" content="website"><meta property="og:url" content="https://thecreatingco.com/vocal-engine/"><meta property="og:image" content="https://thecreatingco.com/assets/vocal-engine/editor.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
@@ -69,27 +69,27 @@ footer{border-top:1px solid var(--line);padding:22px max(5vw,20px);color:var(--q
   <div>
     <p class="kicker">Free Mac plugin · Public test</p>
     <h1>Vocal Engine<small>by Prem</small></h1>
-    <p class="lede">A whole vocal chain in one plugin, laid out like a mixing desk. Six channel strips shape the voice: Impact, Lock, Texture, Presence, Layers and Space. A Scope shows your pitch as you sing.</p>
+    <p class="lede">A whole vocal effects chain in one plugin, built like a lab instrument. Six knobs shape the voice: Impact, Motion, Texture, Presence, Layers and Space. A green oscilloscope screen shows your voice before and after, as you sing.</p>
     <div class="get">
-      <a class="btn" href="https://github.com/armonon/sattari-plugins-suite/releases/download/vocal-engine-v0.3.1-test.1/VocalEngine-by-Prem-0.3.1-test.1-macOS.pkg">Download for Mac <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4"/></svg></a>
+      <a class="btn" href="https://github.com/armonon/sattari-plugins-suite/releases/download/vocal-engine-v0.4.0-test.1/VocalEngine-by-Prem-0.4.0-test.1-macOS.pkg">Download for Mac <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4"/></svg></a>
       <dl class="specs">
-        <div><dt>Version</dt><dd>0.3.1 test 1</dd></div>
+        <div><dt>Version</dt><dd>0.4.0 test 1</dd></div>
         <div><dt>Download</dt><dd>PKG installer</dd></div>
         <div><dt>Formats</dt><dd>Audio Unit, VST3 &amp; standalone app</dd></div>
         <div><dt>Requires</dt><dd>macOS 11+, Apple silicon or Intel</dd></div>
       </dl>
-      <p class="small">Free, no account. Not notarized by Apple yet: see <a href="#install">Install</a> for the one extra step. <a href="https://github.com/armonon/sattari-plugins-suite/releases/tag/vocal-engine-v0.3.1-test.1">Release notes &amp; checksum</a></p>
+      <p class="small">Free, no account. Not notarized by Apple yet: see <a href="#install">Install</a> for the one extra step. <a href="https://github.com/armonon/sattari-plugins-suite/releases/tag/vocal-engine-v0.4.0-test.1">Release notes &amp; checksum</a></p>
     </div>
   </div>
-  <img class="shot" src="/assets/vocal-engine/editor.jpg" width="1600" height="900" alt="Vocal Engine in its console layout: six channel strips (Impact, Lock, Texture, Presence, Layers and Space), each with mode buttons, four small Sound shaping knobs and a fader with a light meter, and a master section with level meters, the Performance Map, Expression, Morph and Lock tuning">
+  <img class="shot" src="/assets/vocal-engine/editor.jpg" width="1600" height="900" alt="Vocal Engine as a lab instrument: a green oscilloscope screen showing the dry and processed waveforms, six knob boxes (Impact, Motion, Texture, Presence, Layers and Space), a row of lit mode buttons, and input, output, Expression and Morph knobs">
 </div></section>
 
 <section class="band" style="background:var(--raise)"><div class="wrap">
-  <h2>Six channels, one voice</h2>
-  <p class="lede">Each strip has a fader and its own modes. Sound shaping adds four small knobs to each when you want more. The lights beside each fader show what your performance is doing to it.</p>
+  <h2>Six knobs, one voice</h2>
+  <p class="lede">Click a knob to see its modes. Sound shaping adds four small knobs for it when you want more. A green lamp on each scale shows what your performance is doing to it.</p>
   <div class="grid3">
     <div><h3>Impact</h3><p>Compression and punch, from gentle control to upfront rap vocals.</p></div>
-    <div><h3>Lock</h3><p>Pitch correction to your key and scale, from natural to hard-tuned.</p></div>
+    <div><h3>Motion</h3><p>Chorus, flanger, phaser, tremolo or an auto-wah that opens as you sing.</p></div>
     <div><h3>Texture</h3><p>Warmth, grit and crunch, blended in rather than slapped on.</p></div>
     <div><h3>Presence</h3><p>Body, clarity, brightness and air, with de-essing built in.</p></div>
     <div><h3>Layers</h3><p>Doubles, wide side copies, in-key harmonies, or a choir of up to twelve voices.</p></div>
@@ -98,11 +98,11 @@ footer{border-top:1px solid var(--line);padding:22px max(5vw,20px);color:var(--q
 </div></section>
 
 <section class="band"><div class="wrap cols">
-  <div><h2>Lock follows you, or your MIDI</h2>
+  <div><h2>Effects, not auto-tune</h2>
     <div class="list">
-      <div><h3>Pick a key and go</h3><p>Lock tunes the voice to the notes of your key and scale.</p></div>
-      <div><h3>Play the notes</h3><p>Send MIDI from a keyboard or a track. Note mode sings the note you hold; Chord mode keeps the voice inside the chord you hold.</p></div>
-      <div><h3>Transpose and tune</h3><p>Shift the voice up to an octave either way, and set A4 anywhere from 415 to 466 Hz, so 432 Hz sessions stay in tune.</p></div>
+      <div><h3>Your pitch stays yours</h3><p>Vocal Engine does no pitch correction. If a take needs tuning, tune it first, then shape it here.</p></div>
+      <div><h3>Movement on tap</h3><p>Motion adds chorus, flanger, phaser, tremolo or auto-wah, with rate, depth, feedback and mix under Sound shaping.</p></div>
+      <div><h3>Harmonies in key</h3><p>Layers can add harmony or choir voices that follow your song’s key and scale.</p></div>
     </div></div>
   <div><h2>Help when you want it</h2>
     <div class="list">
@@ -114,10 +114,10 @@ footer{border-top:1px solid var(--line);padding:22px max(5vw,20px);color:var(--q
 </div></section>
 
 <section class="band phosphor"><div class="wrap split">
-  <img class="shot" src="/assets/vocal-engine/scope.jpg" width="1280" height="720" loading="lazy" alt="The Scope in Pitch view: the sung pitch and the corrected pitch drawn as two trails on a grid of note rows">
+  <img class="shot" src="/assets/vocal-engine/scope.jpg" width="1280" height="720" loading="lazy" alt="The Scope: the dry and processed waveforms of a sung note as two green traces, with pitch, crest and level readouts, beside the six knobs and the scope controls">
   <div><h2>See what you sing</h2>
     <p class="lede">The Scope draws your voice before and after the plugin, lined up sample for sample.</p>
-    <p class="small">Waveform view shows the shape of the sound. Pitch view draws the note you sang next to the note you hear, on a grid of the notes in your key, with how far off key each one was.</p></div>
+    <p class="small">Wave view shows what compression, saturation and Motion do to the shape of the sound. Pitch view draws the input and output pitch on a grid of your key’s notes, so you can see the plugin leaves your pitch alone. Map view shows the Performance Map moving with your delivery.</p></div>
 </div></section>
 
 <section class="band" id="install-wrap"><div class="wrap cols">
