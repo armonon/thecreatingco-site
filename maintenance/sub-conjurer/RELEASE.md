@@ -24,3 +24,10 @@
 - Added Sub Conjurer as slot D1 on `/music/`, including its plugin screenshot, beta status, version and compatibility details, notarized DMG download, and install-notes link.
 - Added the D keypad control and extended vending-machine code handling through D2.
 - Changed only `/music/index.html` and `/music/music.js`; the full live manifest and both production functions were preserved.
+
+## Sub Conjurer 0.1.2
+
+- Published 2026-12-11 as Netlify deploy `6b1c4ff58ed6fbd5e929dab6`, based on `6b1c18642d32e4d305df26a0`.
+- Updated slot D1 on `/music/`, the Tools download section, and the Suite catalog and fallback.
+- The live DMG matched the local notarized universal installer. SHA-256 `ada65246c36347b3c819111acb6a6a2512d9b85b19ef8272716ee3bb8ddc63a3`.
+- The synthetic drum regression, Apple AU validation, and VST3 pluginval strictness 5 passed on source revision `2470fb8`.
