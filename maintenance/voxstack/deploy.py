@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Surgical Netlify release: the exact published manifest plus the files built by build.py.
 
-    deploy.py draft BASELINE_DEPLOY_ID BUILT_DIR     create and verify an unpublished draft
+    deploy.py draft BASELINE_DEPLOY_ID BUILT_DIR TITLE CHANGED_PATH...   create and verify an unpublished draft
+                                                     (CHANGED_PATH: the live files expected to change)
     deploy.py publish BASELINE_DEPLOY_ID DRAFT_ID    make it live, only if BASELINE is still live
 
 Same method as maintenance/scripts/deploy-product-stories.py, including its use of the Netlify
@@ -10,7 +11,6 @@ CLI login. Roll back with: deploy.py publish DRAFT_ID BASELINE_DEPLOY_ID
 import hashlib, json, pathlib, sys, time, urllib.request
 
 SITE = '59ccf268-f99f-43ba-89b6-1117fa561e93'
-ALLOWED_CHANGES = {'/tools/index.html'}
 
 
 def token():
@@ -44,7 +44,7 @@ def functions(deploy):
     return {f['n']: f['d'] for f in deploy.get('available_functions') or []}
 
 
-def draft(baseline, built):
+def draft(baseline, built, title, *expected):
     require_live(baseline)
     live = {f['path']: f['sha'] for f in request('GET', f'/sites/{SITE}/files')}
     funcs = functions(request('GET', f'/deploys/{baseline}'))
@@ -55,11 +55,11 @@ def draft(baseline, built):
     files = dict(live, **{path: hashlib.sha1(data).hexdigest() for path, data in new.items()})
     changed = sorted(p for p in live if files[p] != live[p])
     added = sorted(set(files) - set(live))
-    if set(changed) != ALLOWED_CHANGES or not all('voxstack' in p for p in added):
+    if set(changed) != set(expected) or not all('voxstack' in p for p in added):
         sys.exit(f'unexpected diff: changed={changed} added={added}')
     deploy = request('POST', f'/sites/{SITE}/deploys', {
         'files': files, 'functions': funcs, 'draft': True, 'async': True,
-        'title': 'VOXSTACK 0.9.0: Mac plugin download'})
+        'title': title})
     did = deploy['id']
     for _ in range(120):
         deploy = request('GET', f'/deploys/{did}')
