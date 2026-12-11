@@ -13,5 +13,7 @@
 - Published 2026-12-10 from baseline deploy `6b1b9fe09c48ce2a41eaee5b`.
 - Added Sub Conjurer to the main Music group and increased the group label from 8 to 9 entries.
 - The card links directly to the notarized Mac DMG and to the existing Sub Conjurer details section.
-- The surgical draft was `6b1ba032dc6e4c4a9ac23f52`; Netlify's publish restore produced current live deploy `6b1ba11f0e283dfbb2b3119b`.
-- Only `/tools/index.html` changed; the full live manifest and both production functions were preserved.
+- The first surgical draft was `6b1ba032dc6e4c4a9ac23f52`; Netlify's publish restore produced deploy `6b1ba11f0e283dfbb2b3119b`.
+- The final interactive-catalog deploy is `6b1ba3b9c5112dbc54d3643e`, based on `6b1ba2feee9130faa314bb41`.
+- Final changed files: `/tools/index.html`, `/suite/v1/apps.json`, and `/suite/v1/suite.js`. The catalog and JavaScript fallback both include Sub Conjurer, and the Tools page uses versioned Suite asset URLs so existing caches refresh.
+- The full live manifest and both production functions were preserved.
