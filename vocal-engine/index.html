@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vocal Engine by Prem: free Mac vocal plugin | thecreatingco</title>
+<meta name="description" content="A free vocal chain in one plugin for Mac: pitch Lock with MIDI control, tone, space, layers and a Scope that shows your pitch. Audio Unit, VST3 and standalone. Public test build.">
+<link rel="canonical" href="https://thecreatingco.com/vocal-engine/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e1422'/%3E%3Cpath d='M5 18h4l3-8 4 14 3-10 2 4h6' fill='none' stroke='%2378b8ff' stroke-width='2.6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:title" content="Vocal Engine by Prem for Mac"><meta property="og:description" content="A vocal chain in one plugin, with pitch Lock and a live pitch Scope. Free public test build."><meta property="og:type" content="website"><meta property="og:url" content="https://thecreatingco.com/vocal-engine/"><meta property="og:image" content="https://thecreatingco.com/assets/vocal-engine/editor.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--body:#0e1422;--raise:#151d2f;--line:#3d4d6c;--text:#f2f5fb;--quiet:#adb8cc;--accent:#78b8ff;--bead:#ffd27a}
+.phosphor{--body:#0b1a14;--raise:#10241c;--line:#3f7461;--text:#eefaf4;--quiet:#a5c9b9;--accent:#7cf0b8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--body);color:var(--text);font:400 18px/1.5 Jost,"Century Gothic",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--bead);outline-offset:3px}
+.band{background:var(--body);color:var(--text);padding:clamp(40px,6vw,88px) max(5vw,20px)}
+.wrap{max-width:1240px;margin:0 auto}
+.home{display:flex;justify-content:space-between;gap:16px;padding:10px max(5vw,20px);border-bottom:1px solid var(--line)}
+.home a{color:var(--text);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.home a:hover{text-decoration:underline}
+.home b{font-weight:500}
+.home span{display:flex;gap:24px}
+h1,h2{font-weight:300;line-height:1.06;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,6vw,76px)}
+h1 small{display:block;font-size:.42em;color:var(--quiet);margin-top:10px;letter-spacing:0}
+h2{font-size:clamp(34px,4vw,50px)}
+h3{font-size:21px;font-weight:500;margin:0 0 4px}
+p{margin:0}
+.kicker{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lede{font-size:clamp(19px,1.7vw,22px);color:var(--quiet);margin-top:18px;max-width:30em}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,72px);align-items:center}
+.shot{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+.get{margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 28px;border-radius:4px;background:var(--accent);color:#0e1422;font-size:20px;font-weight:500;text-decoration:none}
+.btn:hover{background:var(--text)}
+.btn svg{width:20px;height:20px}
+.small{font-size:16px;color:var(--quiet);margin-top:14px;max-width:34em}
+.specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;margin:26px 0 0;max-width:30em}
+.specs dt{font-size:14px;color:var(--quiet);text-transform:uppercase;letter-spacing:.08em}
+.specs dd{margin:2px 0 0}
+.split{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,72px);align-items:center}
+.list{display:grid;gap:20px;margin-top:28px}
+.list p{color:var(--quiet)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,88px)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:34px}
+.grid3 p{color:var(--quiet)}
+ol,ul{margin:22px 0 0;padding-left:1.3em}
+li{margin:10px 0;padding-left:4px}
+li::marker{color:var(--accent);font-weight:500}
+code{font:15px/1.4 ui-monospace,Menlo,monospace;background:var(--raise);border:1px solid var(--line);border-radius:3px;padding:1px 5px;overflow-wrap:anywhere}
+.links{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:26px}
+.links a{min-height:44px;display:inline-flex;align-items:center}
+footer{border-top:1px solid var(--line);padding:22px max(5vw,20px);color:var(--quiet);font-size:15px}
+@media(max-width:960px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.hero,.split,.cols{grid-template-columns:minmax(0,1fr)}.split .shot{order:2}}
+@media(max-width:560px){.grid3{grid-template-columns:minmax(0,1fr)}.home span{gap:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav class="home" aria-label="Site"><a href="/start/"><b>thecreatingco.</b></a><span><a href="/music/">Music</a><a href="/tools/">All tools</a></span></nav>
+<main>
+<section class="band" id="download"><div class="wrap hero">
+  <div>
+    <p class="kicker">Free Mac plugin · Public test</p>
+    <h1>Vocal Engine<small>by Prem</small></h1>
+    <p class="lede">A whole vocal chain in one plugin. Six knobs shape the voice: Impact, Lock, Texture, Presence, Layers and Space. A Scope shows your pitch as you sing.</p>
+    <div class="get">
+      <a class="btn" href="https://github.com/armonon/sattari-plugins-suite/releases/download/vocal-engine-v0.3.0-test.1/VocalEngine-by-Prem-0.3.0-test.1-macOS.pkg">Download for Mac <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4"/></svg></a>
+      <dl class="specs">
+        <div><dt>Version</dt><dd>0.3.0 test 1</dd></div>
+        <div><dt>Download</dt><dd>17.8 MB · PKG installer</dd></div>
+        <div><dt>Formats</dt><dd>Audio Unit, VST3 &amp; standalone app</dd></div>
+        <div><dt>Requires</dt><dd>macOS 11+, Apple silicon or Intel</dd></div>
+      </dl>
+      <p class="small">Free, no account. Not notarized by Apple yet: see <a href="#install">Install</a> for the one extra step. <a href="https://github.com/armonon/sattari-plugins-suite/releases/tag/vocal-engine-v0.3.0-test.1">Release notes &amp; checksum</a></p>
+    </div>
+  </div>
+  <img class="shot" src="/assets/vocal-engine/editor.jpg" width="1600" height="900" alt="Vocal Engine with six knobs (Impact, Lock, Texture, Presence, Layers and Space), a mode under each, a Lock tuning row and the Performance Map on the right">
+</div></section>
+
+<section class="band" style="background:var(--raise)"><div class="wrap">
+  <h2>Six knobs, one voice</h2>
+  <p class="lede">Each knob has modes, and Sound shaping opens four plain sliders under it when you want more.</p>
+  <div class="grid3">
+    <div><h3>Impact</h3><p>Compression and punch, from gentle control to upfront rap vocals.</p></div>
+    <div><h3>Lock</h3><p>Pitch correction to your key and scale, from natural to hard-tuned.</p></div>
+    <div><h3>Texture</h3><p>Warmth, grit and crunch, blended in rather than slapped on.</p></div>
+    <div><h3>Presence</h3><p>Body, clarity, brightness and air, with de-essing built in.</p></div>
+    <div><h3>Layers</h3><p>Doubles, wide side copies, in-key harmonies, or a choir of up to twelve voices.</p></div>
+    <div><h3>Space</h3><p>Reverb that ducks while you sing, and delay that lands in the gaps.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap cols">
+  <div><h2>Lock follows you, or your MIDI</h2>
+    <div class="list">
+      <div><h3>Pick a key and go</h3><p>Lock tunes the voice to the notes of your key and scale.</p></div>
+      <div><h3>Play the notes</h3><p>Send MIDI from a keyboard or a track. Note mode sings the note you hold; Chord mode keeps the voice inside the chord you hold.</p></div>
+      <div><h3>Transpose and tune</h3><p>Shift the voice up to an octave either way, and set A4 anywhere from 415 to 466 Hz, so 432 Hz sessions stay in tune.</p></div>
+    </div></div>
+  <div><h2>Help when you want it</h2>
+    <div class="list">
+      <div><h3>Describe your sound</h3><p>Type what you want, such as “more air, less reverb”. You see every change it suggests and choose which to apply.</p></div>
+      <div><h3>Compare fairly</h3><p>A/B and bypass are matched for loudness, so you judge the sound, not the level.</p></div>
+      <div><h3>Presets that blend</h3><p>18 starting points, and Morph to blend between two of them.</p></div>
+    </div>
+    <p class="small">The Assistant runs on your Mac. Nothing is uploaded.</p></div>
+</div></section>
+
+<section class="band phosphor"><div class="wrap split">
+  <img class="shot" src="/assets/vocal-engine/scope.jpg" width="1280" height="720" loading="lazy" alt="The Scope in Pitch view: the sung pitch and the corrected pitch drawn as two trails on a grid of note rows">
+  <div><h2>See what you sing</h2>
+    <p class="lede">The Scope draws your voice before and after the plugin, lined up sample for sample.</p>
+    <p class="small">Waveform view shows the shape of the sound. Pitch view draws the note you sang next to the note you hear, on a grid of the notes in your key, with how far off key each one was.</p></div>
+</div></section>
+
+<section class="band" id="install-wrap"><div class="wrap cols">
+  <div id="install"><h2>Install</h2>
+    <ol><li>Quit your DAW and open the downloaded <b>.pkg</b>.</li>
+    <li>macOS says it can’t check it, because it isn’t notarized yet. Click Done. Open System Settings › Privacy &amp; Security, scroll down and click <b>Open Anyway</b>, then open the installer again.</li>
+    <li>Follow the installer. It adds the Audio Unit, the VST3 and the standalone app. Use Customize to leave any of them out.</li>
+    <li>Open your DAW and look for <b>Sattari Vocal Engine</b>. Rescan plugins if you don’t see it.</li></ol>
+    <p class="small">To remove it, delete <code>Sattari Vocal Engine.component</code> from /Library/Audio/Plug-Ins/Components, <code>Sattari Vocal Engine.vst3</code> from /Library/Audio/Plug-Ins/VST3, and the app from Applications.</p></div>
+  <div><h2>Before you start</h2>
+    <ul><li>This is a test build. Save a copy of your project first.</li>
+    <li>It passes automated tests and plugin validation, but it hasn’t been tested in every DAW or on a physical Intel Mac yet.</li>
+    <li>The sound hasn’t been signed off by ear. Tell us what you hear.</li>
+    <li>There’s no Windows version on this page yet.</li></ul>
+    <p class="links"><a href="/testing/?product=sattari-audio#feedback">Tell us what happened</a><a href="/music/">More music plugins</a></p></div>
+</div></section>
+</main>
+<footer><div class="wrap">Vocal Engine is made by Prem with Sattari. VST is a trademark of Steinberg Media Technologies GmbH. Audio Unit and macOS are trademarks of Apple Inc.</div></footer>
+</body>
+</html>
