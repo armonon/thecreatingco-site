@@ -9,3 +9,10 @@
   do not deploy it as a whole site.
 
 Not tested: running the installer, any DAW, a physical Intel Mac, or the sound by ear.
+
+## Scope screenshot update
+
+- Published: 2026-12-11T07:42:35Z, Netlify deploy `6b1ba74ebde806ff205bd209`
+- Built on live deploy `6b1ba3b9c5112dbc54d3643e`
+- Changed: `/assets/vocal-engine/scope.jpg` only (from commit 4e9fdb4, rendered from the released build)
+- `music/` and `tools/` in this branch are from the first publish above. Live has newer versions from other work.
