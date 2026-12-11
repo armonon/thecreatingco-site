@@ -17,3 +17,10 @@
 - The final interactive-catalog deploy is `6b1ba3b9c5112dbc54d3643e`, based on `6b1ba2feee9130faa314bb41`.
 - Final changed files: `/tools/index.html`, `/suite/v1/apps.json`, and `/suite/v1/suite.js`. The catalog and JavaScript fallback both include Sub Conjurer, and the Tools page uses versioned Suite asset URLs so existing caches refresh.
 - The full live manifest and both production functions were preserved.
+
+## Dedicated Music page
+
+- Published 2026-12-10 as deploy `6b1ba9f05151065c6e306467`, based on `6b1ba74ebde806ff205bd209`.
+- Added Sub Conjurer as slot D1 on `/music/`, including its plugin screenshot, beta status, version and compatibility details, notarized DMG download, and install-notes link.
+- Added the D keypad control and extended vending-machine code handling through D2.
+- Changed only `/music/index.html` and `/music/music.js`; the full live manifest and both production functions were preserved.
