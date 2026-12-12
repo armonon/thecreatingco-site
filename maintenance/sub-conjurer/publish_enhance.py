@@ -30,7 +30,7 @@ for name, destination in {
     page = (source / (name + ".live")).read_text(encoding="utf-8")
     page = re.sub(r"sub-conjurer-0\.1\.[23]-macos-universal\.dmg", filename, page)
     page = re.sub(r"Sub Conjurer 0\.1\.[23]", "Sub Conjurer 0.1.4", page)
-    page = page.replace("v=20261211-sub-conjurer-012", "v=sub-conjurer-014")
+    page = re.sub(r"v=(?:20261211-sub-conjurer-012|sub-conjurer-013)", "v=sub-conjurer-014", page)
     if name == "music":
         start = page.index('data-name="Sub Conjurer"')
         end = page.index("</a>", start)

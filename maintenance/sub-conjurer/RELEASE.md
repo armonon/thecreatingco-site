@@ -31,3 +31,9 @@
 - Updated slot D1 on `/music/`, the Tools download section, and the Suite catalog and fallback.
 - The live DMG matched the local notarized universal installer. SHA-256 `ada65246c36347b3c819111acb6a6a2512d9b85b19ef8272716ee3bb8ddc63a3`.
 - The synthetic drum regression, Apple AU validation, and VST3 pluginval strictness 5 passed on source revision `2470fb8`.
+
+## Sub Conjurer 0.1.4
+
+- Published Enhance to Music slot D1, Tools, and the Suite catalog in deploy `6b1c9775fa3f159193d4e5cc`, based on `6b1c8eb81377853603d9d70f`.
+- Built from `b463703` on top of the existing 0.1.3 drum and automatic-note release. The functional contract and strictness 5 AU and VST3 checks passed.
+- Verified the downloaded DMG against the notarized installer. SHA-256 `fcb961da401983a9fed7c84f262293ac1d92aa4d1a26ce77bde144ab8d3e59e5`.
