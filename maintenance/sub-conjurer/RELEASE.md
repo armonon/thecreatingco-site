@@ -37,3 +37,9 @@
 - Published Enhance to Music slot D1, Tools, and the Suite catalog in deploy `6b1c9775fa3f159193d4e5cc`, based on `6b1c8eb81377853603d9d70f`.
 - Built from `b463703` on top of the existing 0.1.3 drum and automatic-note release. The functional contract and strictness 5 AU and VST3 checks passed.
 - Verified the downloaded DMG against the notarized installer. SHA-256 `fcb961da401983a9fed7c84f262293ac1d92aa4d1a26ce77bde144ab8d3e59e5`.
+
+## Sub Conjurer 0.1.5
+
+- Published Punch to Music slot D1, Tools, and the Suite catalog in deploy `6b1cd5f2edcaf4ce51549fe2`.
+- Source revision `37ab3d0` passed the transient regression and strictness 5 AU and VST3 validation.
+- Verified the live DMG against the notarized installer. SHA-256 `d948f49127fd709725dca1eb96f0189334bddd17f690bee49c0e7f29cc4af237`.
